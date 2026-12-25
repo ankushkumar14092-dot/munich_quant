@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+muniquant21-*.jsonl
+muniquant_qualifier_history*.zip
+prices_hourly.csv
+prices_daily.csv
+news.csv
